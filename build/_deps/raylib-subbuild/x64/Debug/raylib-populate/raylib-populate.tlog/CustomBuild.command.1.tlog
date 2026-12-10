@@ -1,0 +1,150 @@
+^Z:\AIV\LEZIONI\TERZO_ANNO\HOMEWORKS\1945_PROJECT\BUILD\_DEPS\RAYLIB-SUBBUILD\CMAKEFILES\010B49D371FA9FA0CB0ABD8ECD0384B3\RAYLIB-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild/raylib-populate-prefix/tmp/raylib-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/Debug/raylib-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^Z:\AIV\LEZIONI\TERZO_ANNO\HOMEWORKS\1945_PROJECT\BUILD\_DEPS\RAYLIB-SUBBUILD\CMAKEFILES\010B49D371FA9FA0CB0ABD8ECD0384B3\RAYLIB-POPULATE-DOWNLOAD.RULE
+setlocal
+cd Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+Z:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild/raylib-populate-prefix/tmp/raylib-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/Debug/raylib-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^Z:\AIV\LEZIONI\TERZO_ANNO\HOMEWORKS\1945_PROJECT\BUILD\_DEPS\RAYLIB-SUBBUILD\CMAKEFILES\010B49D371FA9FA0CB0ABD8ECD0384B3\RAYLIB-POPULATE-UPDATE.RULE
+setlocal
+cd Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\build\_deps\raylib-src
+if %errorlevel% neq 0 goto :cmEnd
+Z:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild/raylib-populate-prefix/tmp/raylib-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^Z:\AIV\LEZIONI\TERZO_ANNO\HOMEWORKS\1945_PROJECT\BUILD\_DEPS\RAYLIB-SUBBUILD\CMAKEFILES\010B49D371FA9FA0CB0ABD8ECD0384B3\RAYLIB-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/Debug/raylib-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^Z:\AIV\LEZIONI\TERZO_ANNO\HOMEWORKS\1945_PROJECT\BUILD\_DEPS\RAYLIB-SUBBUILD\CMAKEFILES\010B49D371FA9FA0CB0ABD8ECD0384B3\RAYLIB-POPULATE-CONFIGURE.RULE
+setlocal
+cd Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\build\_deps\raylib-build
+if %errorlevel% neq 0 goto :cmEnd
+Z:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/Debug/raylib-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^Z:\AIV\LEZIONI\TERZO_ANNO\HOMEWORKS\1945_PROJECT\BUILD\_DEPS\RAYLIB-SUBBUILD\CMAKEFILES\010B49D371FA9FA0CB0ABD8ECD0384B3\RAYLIB-POPULATE-BUILD.RULE
+setlocal
+cd Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\build\_deps\raylib-build
+if %errorlevel% neq 0 goto :cmEnd
+Z:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/Debug/raylib-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^Z:\AIV\LEZIONI\TERZO_ANNO\HOMEWORKS\1945_PROJECT\BUILD\_DEPS\RAYLIB-SUBBUILD\CMAKEFILES\010B49D371FA9FA0CB0ABD8ECD0384B3\RAYLIB-POPULATE-INSTALL.RULE
+setlocal
+cd Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\build\_deps\raylib-build
+if %errorlevel% neq 0 goto :cmEnd
+Z:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/Debug/raylib-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^Z:\AIV\LEZIONI\TERZO_ANNO\HOMEWORKS\1945_PROJECT\BUILD\_DEPS\RAYLIB-SUBBUILD\CMAKEFILES\010B49D371FA9FA0CB0ABD8ECD0384B3\RAYLIB-POPULATE-TEST.RULE
+setlocal
+cd Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\build\_deps\raylib-build
+if %errorlevel% neq 0 goto :cmEnd
+Z:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/Debug/raylib-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^Z:\AIV\LEZIONI\TERZO_ANNO\HOMEWORKS\1945_PROJECT\BUILD\_DEPS\RAYLIB-SUBBUILD\CMAKEFILES\8B49C356F68F7E4186C7A68910BDB4EA\RAYLIB-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild/CMakeFiles/Debug/raylib-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild/raylib-populate-prefix/src/raylib-populate-stamp/Debug/raylib-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^Z:\AIV\LEZIONI\TERZO_ANNO\HOMEWORKS\1945_PROJECT\BUILD\_DEPS\RAYLIB-SUBBUILD\CMAKEFILES\9F3A5720A902507733CD3792F1F9E0C2\RAYLIB-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^Z:\AIV\LEZIONI\TERZO_ANNO\HOMEWORKS\1945_PROJECT\BUILD\_DEPS\RAYLIB-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SZ:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild -BZ:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild --check-stamp-file Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,10 @@
+^Z:\AIV\LEZIONI\TERZO_ANNO\HOMEWORKS\1945_PROJECT\BUILD\_DEPS\RAYLIB-SRC\SRC\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SZ:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project -BZ:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build --check-stamp-file Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-build/raylib/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

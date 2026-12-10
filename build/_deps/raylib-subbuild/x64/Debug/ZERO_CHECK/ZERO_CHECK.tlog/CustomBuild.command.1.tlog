@@ -1,0 +1,10 @@
+^Z:\AIV\LEZIONI\TERZO_ANNO\HOMEWORKS\1945_PROJECT\BUILD\_DEPS\RAYLIB-SUBBUILD\CMAKEFILES\9F3A5720A902507733CD3792F1F9E0C2\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SZ:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild -BZ:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-subbuild/raylib-populate.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

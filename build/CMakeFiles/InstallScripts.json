@@ -1,0 +1,11 @@
+{
+	"InstallScripts" : 
+	[
+		"Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/cmake_install.cmake",
+		"Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-build/cmake_install.cmake",
+		"Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-build/raylib/cmake_install.cmake",
+		"Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-build/raylib/external/glfw/cmake_install.cmake",
+		"Z:/AIV/lezioni/Terzo_anno/Homeworks/1945_Project/build/_deps/raylib-build/raylib/external/glfw/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

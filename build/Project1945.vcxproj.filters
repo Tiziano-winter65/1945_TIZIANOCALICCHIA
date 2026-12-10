@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\src\Boss.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\src\Bullet.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\src\Collision.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\src\Enemy.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\src\EnemyBullet.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\src\Explosion.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\src\Hud.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\src\Isle.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\src\Main.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\src\Player.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\src\Wave.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="Z:\AIV\lezioni\Terzo_anno\Homeworks\1945_Project\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{557F45E9-7A46-37D2-98A3-7B1F646AFFAB}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
